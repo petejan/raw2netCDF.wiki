@@ -9,4 +9,8 @@ Instruments
 
 This package also adds attributes to the netCDF file that are complaint with IMOS or OceadSITES 
  
+TODO: add a prototype matadata file fro the attributes from
+
+http://www.oceansites.org/docs/oceansites_data_format_reference_manual.pdf
+
 
